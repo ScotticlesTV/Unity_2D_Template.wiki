@@ -5,6 +5,7 @@ The template adds various "Modules" that can be either in conjunction with other
 
 # Modules
 ## Screen Fading
+## Scene Changing
 ## Player Input
 ## Pause Menu
 ## Main Menu
