@@ -1,7 +1,7 @@
 # Overview
 The _Screen Fading_ module of the Unity 2D Template adds a simple way to manage screen fades in your game/project.
 
-## The ScreenFadeManager
+## ScreenFadeManager
 The "ScreenFadeManager" script is the central point of functionality for this module.
 
 In order for the manager to function as intended.
